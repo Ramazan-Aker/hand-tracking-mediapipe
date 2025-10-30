@@ -1,0 +1,15 @@
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Sanal Ortam (Virtual Environment) klasörleri
+venv/
+env/
+*.env
+
+# IDE ayar klasörleri
+.vscode/
+.idea/
+
+# Programın ürettiği çıktılar
+screenshots/
